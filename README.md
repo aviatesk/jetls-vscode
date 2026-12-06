@@ -35,11 +35,11 @@ diagnostic, macro-aware go-to definition and such.
 - [Julia](https://julialang.org/downloads) v1.12.2 through 1.13.x, with the
   `julia` command available on `PATH`
 
-Until Julia 1.14 is released, JETLS supports it on a best-effort basis, and
-only its latest prerelease at the time of each JETLS release; earlier 1.14
-prereleases are not supported.
-JETLS also runs on Julia 1.15 nightly builds, but may break at any time as Julia
-changes. It does not support Julia 1.12.1 or earlier.
+Until Julia 1.14 is released, JETLS supports it on a best-effort basis, and only
+its latest prerelease at the time of each JETLS release; earlier 1.14
+prereleases are not supported. JETLS also runs on Julia 1.15 nightly builds, but
+may break at any time as Julia changes. It does not support Julia 1.12.1 or
+earlier.
 
 ## Installation
 
