@@ -8,7 +8,7 @@ This file describes changes delivered by extension updates, including updates to
 ## Unreleased
 
 - Commit: [`HEAD`](https://github.com/aviatesk/jetls-vscode/commit/HEAD)
-- Diff: [`v2026.12.8...HEAD`](https://github.com/aviatesk/jetls-vscode/compare/v2026.12.8...HEAD)
+- Diff: [`v2026.12.9...HEAD`](https://github.com/aviatesk/jetls-vscode/compare/v2026.12.9...HEAD)
 - Pinned JETLS: <!-- Set during release preparation; do not edit by hand. -->
 
 ### Language server
@@ -16,6 +16,23 @@ This file describes changes delivered by extension updates, including updates to
 <!-- Generated during release preparation; do not edit by hand. -->
 
 ### VS Code extension
+
+## v2026.12.9
+
+- Commit: [`v2026.12.9`](https://github.com/aviatesk/jetls-vscode/commit/v2026.12.9)
+- Diff: [`v2026.12.8...v2026.12.9`](https://github.com/aviatesk/jetls-vscode/compare/v2026.12.8...v2026.12.9)
+- Pinned JETLS: [`2026-12-09`](https://github.com/aviatesk/JETLS.jl/releases/tag/2026-12-09)
+
+### Language server
+
+Updated managed JETLS from `2026-12-08` to `2026-12-09`.
+
+- [Release notes for 2026-12-09](https://github.com/aviatesk/JETLS.jl/releases/tag/2026-12-09)
+- [Full server diff](https://github.com/aviatesk/JETLS.jl/compare/2026-12-08...2026-12-09)
+
+### VS Code extension
+
+No changes to the extension itself.
 
 ## v2026.12.8
 
