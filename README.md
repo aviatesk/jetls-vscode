@@ -224,7 +224,7 @@ For detailed configuration options and examples, see the
 ```json
 {
   "jetls-client.settings": {
-    // Wait 2 seconds after save before running full analysis
+    // Wait at most 2 seconds after save before running full analysis
     "full_analysis": {
       "debounce": 2.0
     },
