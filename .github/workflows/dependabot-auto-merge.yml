@@ -1,9 +1,8 @@
 name: dependabot auto-merge
 
 on:
-  # Dependabot's pull_request workflows get a read-only token. Keep this
-  # privileged workflow API-only: never check out or execute PR code.
-  pull_request_target:
+  # Keep this privileged workflow API-only: never check out or execute PR code.
+  pull_request:
     branches:
       - master
     types:
